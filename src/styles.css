@@ -1,0 +1,12 @@
+:root{
+  --bg:#050006;
+  --accent:#ff00ff;
+}
+body{margin:0;font-family:Inter,system-ui,Arial;background:var(--bg);color:#fff}
+.site-header{display:flex;align-items:center;gap:16px;padding:20px;background:rgba(0,0,0,0.3);border-bottom:1px solid rgba(255,255,255,0.03)}
+.logo{width:56px;height:56px;object-fit:contain}
+.store-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:32px}
+.store-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,0,255,0.12);box-shadow:0 6px 30px rgba(255,0,255,0.06)}
+.buy-btn{background:var(--accent);border:none;padding:10px 16px;border-radius:999px;color:#fff;cursor:pointer}
+.price{font-weight:700;margin:8px 0}
+.site-footer{padding:40px;text-align:center;opacity:0.7}
